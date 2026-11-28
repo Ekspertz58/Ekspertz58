@@ -22,10 +22,9 @@ Jestem developerem zainteresowanym tworzeniem projektów, rozwijaniem swoich umi
 
 ### 🚀 Moja działalność
 
-- 💻 **Developer** – rozwijanie własnych projektów i rozwiązań.
-- ⚡ **Wise Roleplay** – pracuję nad projektem.
-- 🛠️ **MarolliScripts.pl** – aktywnie się udzielam.
-- 💳 **payhub.pl** – aktywnie się udzielam.
+- ⚡ **Owner & Lead Developer** – @ Wise Roleplay.
+- 🛠️ **Manager & Developer** - @ MarolliScripts.pl.
+- 💳 **Co-Founder** – @ PayHub.pl.
 
 ---
 
