@@ -1,12 +1,10 @@
- <!-- Ekspertz58 | GitHub Profile README -->
-
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:30363d&height=200&section=header&text=Ekspertz58&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Building%20useful%20things.&descAlignY=60&descSize=16" width="100%" />
 
 # Siemka, tu Ekspertz58 👋
 
-**Developer | JavaScript & TypeScript**
+**Developer | Frontend & Backend**
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ekspertz58-181717?style=for-the-badge&logo=github)](https://github.com/Ekspertz58)
 
@@ -43,11 +41,27 @@ Jestem developerem zainteresowanym tworzeniem projektów, rozwijaniem swoich umi
 
 ### ⚙️ Technologie & Narzędzia
 
-<div align="center">
+#### 🌐 Frontend
 
-<img src="https://skillicons.dev/icons?i=js,ts,nodejs,react,html,css&theme=dark" />
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-</div>
+#### ⚙️ Backend & Scripting
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+
+#### 🗄️ Bazy Danych
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+#### 🖥️ Środowisko & Systemy
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
 
