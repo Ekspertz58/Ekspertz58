@@ -48,5 +48,5 @@ Oto technologie i narzędzia, którymi posługuję się w moich projektach:
 
 ## 🛠️ Nad czym aktualnie pracuję?
 
-* 🔭 Pracuję nad **Wise Roleplay** i udzielam się aktywnie dla **MarolliScripts.pl**.
+* 🔭 Pracuję nad **Wise Roleplay** i udzielam się aktywnie dla **MarolliScripts.pl** oraz **payhub.pl**.
 * 💬 Zapytaj mnie o cokolwiek związanego z **cyberbezpieczeństwem, Lua, JS**.
