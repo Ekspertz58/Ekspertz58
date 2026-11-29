@@ -24,6 +24,7 @@ Jestem developerem zainteresowanym tworzeniem projektów, rozwijaniem swoich umi
 
 - ⚡ **Owner & Lead Developer** – @ Wise Roleplay.
 - 🛠️ **Manager & Developer** - @ MarolliScripts.pl.
+- 🌍 **Owner & Developer** - @ EuropeSMP.PL
 - 💳 **Co-Founder** – @ PayHub.pl.
 
 ---
